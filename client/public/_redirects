@@ -1,0 +1,6 @@
+https://desmondgilmour.com/      https://desmondgilmour.ca/       301!
+https://www.desmondgilmour.com/  https://desmondgilmour.ca/       301!
+
+# Keep existing downloads available while forwarding article and other page paths.
+https://desmondgilmour.com/*     https://desmondgilmour.ca/:splat  301
+https://www.desmondgilmour.com/* https://desmondgilmour.ca/:splat  301
